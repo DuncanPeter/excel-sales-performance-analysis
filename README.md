@@ -46,7 +46,8 @@ The dashboard includes:
 - Monthly revenue trend chart.
 - Product and region slicers for interactive filtering.
 
-![Excel Sales Performance Dashboard.png(3)](Sales_Performance_Dashboard.png(3))
+![Sales Performance Dashboard.png(3).pdf](Sales_Performance_Dashboard.png(3).pdf)
+
 
 ## Project Files
 
